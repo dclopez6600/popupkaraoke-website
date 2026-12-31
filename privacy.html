@@ -7,13 +7,12 @@
   <title>Privacy Policy — PopUp Karaoke</title>
   <meta name="description" content="PopUp Karaoke Privacy Policy. How we collect, use, and protect your information when you use popupkaraoke.net.">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://popupkaraoke.net/privacy.html">
+  <link rel="canonical" href="https://popupkaraoke.net/privacy">
 
-  <link rel="icon" type="image/png" sizes="512x512" href="puklogo.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
   <link rel="preconnect" href="https://elfsightcdn.com">
-  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
-  <link rel="dns-prefetch" href="https://square.link">
+<link rel="dns-prefetch" href="https://square.link">
   <link rel="dns-prefetch" href="https://formsubmit.co">
   <link rel="dns-prefetch" href="https://www.googletagmanager.com">
   <link rel="dns-prefetch" href="https://www.google-analytics.com">
@@ -40,10 +39,10 @@
       </a>
       <button class="nav-toggle" id="navToggle" aria-controls="navLinks" aria-expanded="false" aria-label="Toggle menu"><span></span><span></span><span></span></button>
       <ul class="nav-links" id="navLinks">
-        <li><a href="/#about">About</a></li>
+        <li><a href="/about">About</a></li>
         <li><a href="/#events">Events</a></li>
         <li><a href="/#services">Services</a></li>
-        <li><a href="/faq.html">FAQ</a></li>
+        <li><a href="/faq">FAQ</a></li>
         <li><a href="/#contact">Contact</a></li>
         <li><a class="nav-cta" href="https://square.link/u/CmsBTgrE?src=privacy" target="_blank" rel="noopener">💳 Pay</a></li>
       </ul>
@@ -144,15 +143,15 @@
         <h4>Pages</h4>
         <ul>
           <li><a href="/">Home</a></li>
-          <li><a href="/faq.html">FAQ</a></li>
+          <li><a href="/faq">FAQ</a></li>
           <li><a href="/#contact">Contact</a></li>
         </ul>
       </div>
       <div class="foot-col">
         <h4>Legal</h4>
         <ul>
-          <li><a href="/privacy.html" aria-current="page">Privacy</a></li>
-          <li><a href="/terms.html">Terms</a></li>
+          <li><a href="/privacy" aria-current="page">Privacy</a></li>
+          <li><a href="/terms">Terms</a></li>
         </ul>
       </div>
       <div class="foot-col">
@@ -166,21 +165,11 @@
     <div class="foot-bottom">
       <p>© <span id="year">2026</span> PopUp Karaoke, LLC. Veteran-owned. All rights reserved.</p>
       <div class="foot-links">
-        <a href="/privacy.html">Privacy</a>
-        <a href="/terms.html">Terms</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
       </div>
     </div>
   </footer>
-
-  <script>
-    (function(){
-      var yr=document.getElementById('year'); if(yr) yr.textContent=new Date().getFullYear();
-      var nav=document.getElementById('nav');
-      window.addEventListener('scroll',function(){nav.classList.toggle('scrolled',window.scrollY>30);},{passive:true});
-      var t=document.getElementById('navToggle'),l=document.getElementById('navLinks');
-      if(t&&l){t.addEventListener('click',function(){var o=l.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false');document.body.classList.toggle('menu-open',o);});}
-    })();
-  </script>
   <!-- Sticky mobile CTA bar -->
   <div class="mobile-cta" aria-label="Quick actions">
     <div class="mobile-cta-inner">
@@ -189,5 +178,6 @@
     </div>
   </div>
 
+  <script defer src="/app.js"></script>
 </body>
 </html>

@@ -9,15 +9,15 @@
   <title>Song Request List | Submit Your Karaoke Songs | PopUp Karaoke</title>
   <meta name="description" content="Browse our 61,000+ song library by genre and submit your song requests before your event. Share this page with your guests so everyone can pick their songs in advance.">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://popupkaraoke.net/song-request.html">
+  <link rel="canonical" href="https://popupkaraoke.net/song-request">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Song Request List | PopUp Karaoke">
   <meta property="og:description" content="Browse 61,000+ songs by genre and submit requests before your event. Share with your guests!">
-  <meta property="og:url" content="https://popupkaraoke.net/song-request.html">
-  <meta property="og:image" content="https://popupkaraoke.net/og-image.webp">
+  <meta property="og:url" content="https://popupkaraoke.net/song-request">
+  <meta property="og:image" content="https://popupkaraoke.net/og-image.png">
 
-  <link rel="icon" type="image/png" sizes="512x512" href="puklogo.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
   <link rel="stylesheet" href="style.css">
 
@@ -82,8 +82,8 @@
       </button>
       <ul class="nav-links" id="navLinks">
         <li><a href="/#events">Events</a></li>
-        <li><a href="/faq.html">FAQ</a></li>
-        <li><a href="/about.html">About</a></li>
+        <li><a href="/faq">FAQ</a></li>
+        <li><a href="/about">About</a></li>
         <li><a href="/#contact">Contact</a></li>
         <li><a class="nav-phone" href="tel:+12197581313">📞 219.758.1313</a></li>
         <li><a class="nav-cta" href="https://square.link/u/CmsBTgrE?src=song-request" target="_blank" rel="noopener">💳 Pay</a></li>
@@ -106,20 +106,25 @@
       </div>
     </section>
 
-    <!-- Genre Nav -->
+    <!-- Search & Genre Nav -->
     <div class="container">
+      <div class="sr-search-wrap">
+        <label for="songSearchInput" class="visually-hidden">Search songs by title or artist</label>
+        <input type="search" id="songSearchInput" class="sr-search-input" placeholder="Search by song title or artist (e.g. Sweet Caroline, Taylor Swift)…" autocomplete="off">
+        <button type="button" id="songSearchClear" class="sr-search-clear" aria-label="Clear search">&times;</button>
+      </div>
       <div class="genre-nav" id="genreNav">
-        <button class="genre-pill active" data-genre="all">⭐ All Favorites</button>
-        <button class="genre-pill" data-genre="pop">💅 Pop</button>
-        <button class="genre-pill" data-genre="rock">🎸 Rock</button>
-        <button class="genre-pill" data-genre="country">🤠 Country</button>
-        <button class="genre-pill" data-genre="rnb">🎙️ R&amp;B / Soul</button>
-        <button class="genre-pill" data-genre="hiphop">🎤 Hip-Hop</button>
-        <button class="genre-pill" data-genre="classic">🎼 Classics</button>
-        <button class="genre-pill" data-genre="wedding">💍 Wedding</button>
-        <button class="genre-pill" data-genre="holiday">🎄 Holiday</button>
-        <button class="genre-pill" data-genre="crowd">🙌 Crowd Singalongs</button>
-        <button class="genre-pill" data-genre="latin">🌶️ Latin</button>
+        <button type="button" class="genre-pill active" data-genre="all">⭐ All Favorites</button>
+        <button type="button" class="genre-pill" data-genre="pop">💅 Pop</button>
+        <button type="button" class="genre-pill" data-genre="rock">🎸 Rock</button>
+        <button type="button" class="genre-pill" data-genre="country">🤠 Country</button>
+        <button type="button" class="genre-pill" data-genre="rnb">🎙️ R&amp;B / Soul</button>
+        <button type="button" class="genre-pill" data-genre="hiphop">🎤 Hip-Hop</button>
+        <button type="button" class="genre-pill" data-genre="classic">🎼 Classics</button>
+        <button type="button" class="genre-pill" data-genre="wedding">💍 Wedding</button>
+        <button type="button" class="genre-pill" data-genre="holiday">🎄 Holiday</button>
+        <button type="button" class="genre-pill" data-genre="crowd">🙌 Crowd Singalongs</button>
+        <button type="button" class="genre-pill" data-genre="latin">🌶️ Latin</button>
       </div>
 
       <div class="song-grid" id="songGrid"></div>
@@ -139,7 +144,7 @@
         <h2>🎤 Submit Your Song Request List</h2>
         <form action="https://formsubmit.co/booking@popupkaraoke.net" method="POST">
           <input type="hidden" name="_subject" value="Song Request List — PopUp Karaoke">
-          <input type="hidden" name="_next" value="https://popupkaraoke.net/thank-you.html">
+          <input type="hidden" name="_next" value="https://popupkaraoke.net/thank-you">
           <input type="hidden" name="_captcha" value="false">
           <input type="hidden" name="selected_songs" id="selectedSongsInput" value="">
 
@@ -210,20 +215,20 @@
       <div class="foot-col">
         <h4>Events</h4>
         <ul>
-          <li><a href="/wedding-karaoke.html">Weddings</a></li>
-          <li><a href="/birthday-karaoke.html">Birthdays</a></li>
-          <li><a href="/corporate-karaoke.html">Corporate</a></li>
-          <li><a href="/bachelorette-karaoke.html">Bachelorette</a></li>
-          <li><a href="/holiday-party-karaoke.html">Holiday Parties</a></li>
+          <li><a href="/wedding-karaoke">Weddings</a></li>
+          <li><a href="/birthday-karaoke">Birthdays</a></li>
+          <li><a href="/corporate-karaoke">Corporate</a></li>
+          <li><a href="/bachelorette-karaoke">Bachelorette</a></li>
+          <li><a href="/holiday-party-karaoke">Holiday Parties</a></li>
         </ul>
       </div>
       <div class="foot-col">
         <h4>Areas</h4>
         <ul>
-          <li><a href="/chicago-karaoke.html">Chicago</a></li>
-          <li><a href="/northwest-indiana-karaoke.html">NW Indiana</a></li>
-          <li><a href="/hammond-karaoke.html">Hammond</a></li>
-          <li><a href="/crown-point-karaoke.html">Crown Point</a></li>
+          <li><a href="/chicago-karaoke">Chicago</a></li>
+          <li><a href="/northwest-indiana-karaoke">NW Indiana</a></li>
+          <li><a href="/hammond-karaoke">Hammond</a></li>
+          <li><a href="/crown-point-karaoke">Crown Point</a></li>
         </ul>
       </div>
       <div class="foot-col">
@@ -317,14 +322,29 @@
 
     var selected = [];
     var currentGenre = 'all';
+    var searchQuery = '';
     var grid = document.getElementById('songGrid');
     var bar = document.getElementById('requestBar');
     var countEl = document.getElementById('selectedCount');
     var listDisplay = document.getElementById('selectedListDisplay');
     var hiddenInput = document.getElementById('selectedSongsInput');
+    var searchInput = document.getElementById('songSearchInput');
+    var searchClear = document.getElementById('songSearchClear');
+
+    function esc(s) {
+      return String(s).replace(/[&<>"']/g, function(c){
+        return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+      });
+    }
 
     function renderSongs() {
+      var q = searchQuery.trim().toLowerCase();
       var filtered = currentGenre === 'all' ? songs : songs.filter(function(s){ return s.g.indexOf(currentGenre) !== -1; });
+      if (q) {
+        filtered = filtered.filter(function(s){
+          return s.t.toLowerCase().indexOf(q) !== -1 || s.a.toLowerCase().indexOf(q) !== -1;
+        });
+      }
       // Deduplicate by title+artist
       var seen = {};
       filtered = filtered.filter(function(s){
@@ -333,12 +353,31 @@
         seen[key] = true;
         return true;
       });
+      if (!filtered.length && q) {
+        grid.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:2rem 1rem;background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:0.75rem;">'
+          + '<p style="color:var(--text-dim);margin-bottom:1rem;"><strong>"' + esc(searchQuery.trim()) + '"</strong> isn\'t in our featured preview list — but with <strong>61,000+ songs</strong>, we almost certainly have it!</p>'
+          + '<button type="button" class="btn btn-primary" id="addSearchedSongBtn">+ Add "' + esc(searchQuery.trim()) + '" to My Request List</button>'
+          + '</div>';
+        var addSearched = document.getElementById('addSearchedSongBtn');
+        if (addSearched) {
+          addSearched.addEventListener('click', function(){
+            var firstCustom = document.querySelector('.custom-song-input');
+            if (firstCustom) {
+              firstCustom.value = searchQuery.trim();
+              var formEl = document.getElementById('request-form');
+              if (formEl) formEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              firstCustom.focus();
+            }
+          });
+        }
+        return;
+      }
       grid.innerHTML = filtered.map(function(s, i){
         var key = s.t + '|' + s.a;
         var isSel = selected.indexOf(key) !== -1;
-        return '<button class="song-card'+(isSel?' selected':'')+'" type="button" data-key="'+key+'" data-title="'+s.t+'" data-artist="'+s.a+'">'
+        return '<button class="song-card'+(isSel?' selected':'')+'" type="button" data-key="'+esc(key)+'" data-title="'+esc(s.t)+'" data-artist="'+esc(s.a)+'">'
           + '<span class="song-num">'+(isSel?'✓':(i+1))+'</span>'
-          + '<div class="song-info"><div class="song-title">'+s.t+'</div><div class="song-artist">'+s.a+'</div></div>'
+          + '<div class="song-info"><div class="song-title">'+esc(s.t)+'</div><div class="song-artist">'+esc(s.a)+'</div></div>'
           + '</button>';
       }).join('');
     }
@@ -360,11 +399,26 @@
       var key = card.dataset.key;
       var idx = selected.indexOf(key);
       if(idx === -1){ selected.push(key); } else { selected.splice(idx, 1); }
-      card.classList.toggle('selected', selected.indexOf(key) !== -1);
-      var numEl = card.querySelector('.song-num');
-      if(numEl) numEl.textContent = selected.indexOf(key) !== -1 ? '✓' : '';
+      renderSongs();
       updateBar();
     });
+
+    if (searchInput) {
+      searchInput.addEventListener('input', function(){
+        searchQuery = this.value;
+        if (searchClear) searchClear.classList.toggle('visible', !!searchQuery.trim());
+        renderSongs();
+      });
+    }
+    if (searchClear && searchInput) {
+      searchClear.addEventListener('click', function(){
+        searchQuery = '';
+        searchInput.value = '';
+        searchClear.classList.remove('visible');
+        renderSongs();
+        searchInput.focus();
+      });
+    }
 
     document.getElementById('genreNav').addEventListener('click', function(e){
       var pill = e.target.closest('.genre-pill');
@@ -393,5 +447,6 @@
     updateBar();
   })();
   </script>
+  <script defer src="/app.js"></script>
 </body>
 </html>
